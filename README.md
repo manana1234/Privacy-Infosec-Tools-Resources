@@ -119,6 +119,8 @@
         </tr>
       </table>
       <ul>
+        <li><a href="https://humm.to/email">humm.to</a></li>
+         <p>humm.to offers free email at mail.humm.to with post-quantum encrypted connections (hybrid X25519 + ML-KEM-768) and encrypted storage, with no phone number required at signup.</p>
         <li><a href="https://proton.me/mail">Proton MAil</a></li>
          <p>Proton Mail is an end-to-end encrypted email service founded in 2013 in Geneva, Switzerland.</p>
         <li><a href="https://skiff.com/mail">Skiff Mail</a></li>
